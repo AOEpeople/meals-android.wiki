@@ -1,4 +1,4 @@
-![Navigation](navigation.png)
+[![Navigation](navigation.png)](navigation.png)
 
 ## App closed
 
