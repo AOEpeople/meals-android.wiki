@@ -20,6 +20,8 @@ Clicking the **€** icon leads to the ACCOUNT screen.
 
 Clicking the **Settings** entry in the menu leads to the SETTINGS screen.
 
+**Swiping down** refreshes the screen. If the credetnials have become invalid the LOGIN screen is shown.
+
 Pressing the **Back** button closes the app.
 
 ## ACCOUNT
@@ -27,6 +29,8 @@ Pressing the **Back** button closes the app.
 Clicking the **€** icon on the ACCOUNT screen has no effect.
 
 Clicking the **Settings** entry in the menu leads to the SETTINGS screen.
+
+**Swiping down** refreshes the screen. If the credetnials have become invalid the LOGIN screen is shown.
 
 Pressing the **Back** leads back to the CURRENT WEEK screen.
 
