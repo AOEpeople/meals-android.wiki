@@ -1,5 +1,3 @@
-# Restoring the WebView
-
 The WebView should be persisted when the activity is closed so that its state (URL, DOM state, scroll position, ...) can be restored if the activity gets destroyed while being in the background.
 
 However, the app must not run its usual page check in the resulting onPageFinished(). For example: The LoginActivity is shown where the user enters his credentials and logs in. Meanwhile the WebActivity had been destroyed in the background so it's recreated and the WebView restored. The restored page is invalid (which is why the LoginActivity had been shown in the first place). If the page check run immediately after restoring the invalid page, the LoginActivity would be shown again - although the user might have entered valid credentials this time.
