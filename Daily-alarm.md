@@ -1,3 +1,14 @@
+[![Alarms](alarms.png)](alarms.png)
+
+Three times are set to configure the app's timing:
+* The **reminder time** at which the app checks the user's participation. If it fails it will retry after 5 minutes.
+* The **latest reminder time** after which the app will stop trying to contact the server. If it has failed until then it will notify the user so he can try manually.
+* When the **deadline** is reached the app removes the notification because the user cannot register anymore.
+
+Normally, if the reminder frequency is set accordingly, the app checks the user's participation at the reminder time and eventually shows the "You haven't registered yet." notification:
+
+If the app cannot contact the server it retries every 5 minutes until it succeeds or passes the latest reminder time. That could happen because the user is not connected to the internet. Then, the app stops trying to connect to the server and informs the user about it, also telling 
+
 In the afternoon the app has to check whether the user has registered for the next day's meal.
 
 That behavior is implemented using an alarm the system triggers every day at the same time. The app receives the alarm, checks whether the user has enabled notification for the next day and eventually proceeds to contact the server.
